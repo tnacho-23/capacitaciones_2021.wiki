@@ -15,7 +15,7 @@ copié un proyecto ya realizado de la carpeta maps y lo fui modificando de acue
 del desafío. Creo que lo más difícil fue poder orientar las piezas de carretera a lo largo del mapa,
 pues era tedioso ya que no estaba familiarizado con cuales eran las direcciones que se seguían.
 De lo visto en clases lo más útil fueron los conceptos finales donde se mostraba el entorno en el
-que trabajaramos, sin embargo los conceptos más concretos, como lo aprendido sobre el duckiebot,
+que trabajarémos, sin embargo los conceptos más concretos, como lo aprendido sobre el duckiebot,
 no sirvieron mucho para este desafío.
 Sin duda que el principal aprendizaje con el que me quedo esta semana, es familiarizarme con
 el simulador pues será la principal herramienta a lo largo del semestre.
