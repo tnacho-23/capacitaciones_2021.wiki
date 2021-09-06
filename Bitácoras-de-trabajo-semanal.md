@@ -1,1 +1,0 @@
-En esta wiki se irá agregando semana a semana una bitácora de cada desafío que se presente en las capacitaciones de gym-duckietown
