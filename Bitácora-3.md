@@ -1,0 +1,5 @@
+Esta semana, la misión consistió en realizar un programa capaz de reconocer los patos dentro del simulador. Esto fue posible gracias a un programa capaz de detectar un color específico para crear una máscara al rededor de él, aplicarla a la imagen original y luego detectar los lugares donde está la máscara para dejarlos seleccionados.
+
+Sin duda, fue una tarea muy compleja, me demoré bastante en encontrar cuál era el color amarillo que servía para los patos. Además no comprendía bien cómo aplicar los comandos útiles que fueron entregados, por lo que tuve que hacer una pequeña investigación y ver varios ejemplos de cómo funciona la librería, en contextos similares y en otros contextos. 
+
+Creo que lo aprendido en clases igual fue muy útil, me sirvió para poder organizarme mentalmente la lógica que seguiría el programa. En general, creo que es el desafío semanal que más me ha costado y en el que más he podido aprender.
