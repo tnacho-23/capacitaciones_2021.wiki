@@ -1,0 +1,5 @@
+Para esta misión semanal, se pedía realizar un programa a implementar en el simulador, el cual fuera capaz de detectar a qué distancia se encuentra un pato. Luego, si la distancia era muy pequeña, se debía realizar un _frenado de emergencia_ automático para evitar lastimar a algún ciudadano.
+
+Este desafío no fue complicado, sin embargo creo que era muy importante tener claro y entender bien lo que se enseñó en la cátedra, pues aunque el código a escribir no era complejo, sí era necesario comprender los conceptos y fórmulas vistas en clases para poder desarrollar de buena forma el desafío. Lo más complejo para mi fue desarrollar el sistema de frenado, pues quería que una vez se frenaba fuera posible seguirse moviendo, evitando arrollar al pato, pero gracias a la ayuda que recibí mediante discord, pude llevar a cabo esto.
+
+Creo que esta semana me encontré una tarea desafiante, sin embargo no era imposible ni demandaba mucho tiempo de realizar. Me sirvió para ejercitar conceptos de programación y aplicarlos al simulador.
